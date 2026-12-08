@@ -3,7 +3,7 @@
 ============================= test session starts ==============================
 platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/enhomie/enhomie/main/.venv-package/bin/python3
 cachedir: .pytest_cache
-Using --randomly-seed=1818176371
+Using --randomly-seed=3521418856
 rootdir: /home/runner/work/enhomie/enhomie/main
 configfile: pyproject.toml
 plugins: anyio-4.16.0, xdist-3.8.0, sphinx-0.7.1, randomly-5.1.0, clarity-1.0.1, respx-0.23.1, mypy-1.1.0, cov-7.1.0
@@ -12,246 +12,246 @@ created: 4/4 workers
 
 scheduling tests via LoadScheduling
 
-enhomie/philips/test/test_stream.py::test_PhueStreamItem 
-enhomie/homie/childs/test/test_origin.py::test_HomieOrigin_cover 
-enhomie/philips/test/test_models.py::test_PhueModels_cover 
-enhomie/homie/test/test_homie.py::test_Homie_jinja2 
-[gw0] [  0%] PASSED enhomie/philips/test/test_models.py::test_PhueModels_cover 
 enhomie/builtins/test/test_store.py::test_DriverBltnStore 
-[gw3] [  1%] PASSED enhomie/homie/test/test_homie.py::test_Homie_jinja2 
-enhomie/homie/test/test_homie.py::test_Homie_printer 
-[gw0] [  2%] PASSED enhomie/builtins/test/test_store.py::test_DriverBltnStore 
-enhomie/builtins/test/test_store.py::test_DriverBltnStore_cover 
-[gw1] [  3%] PASSED enhomie/philips/test/test_stream.py::test_PhueStreamItem 
-enhomie/philips/test/test_stream.py::test_PhueStream_samples 
-[gw2] [  4%] PASSED enhomie/homie/childs/test/test_origin.py::test_HomieOrigin_cover 
-enhomie/homie/test/test_models.py::test_HomieModels_cover 
-[gw2] [  5%] PASSED enhomie/homie/test/test_models.py::test_HomieModels_cover 
-enhomie/execution/test/test_restful.py::test_arguments 
-[gw2] [  5%] PASSED enhomie/execution/test/test_restful.py::test_arguments 
-enhomie/ubiquiti/test/test_device.py::test_UbiqDevice 
-[gw3] [  6%] PASSED enhomie/homie/test/test_homie.py::test_Homie_printer 
-[gw1] [  7%] PASSED enhomie/philips/test/test_stream.py::test_PhueStream_samples 
-enhomie/homie/test/test_homie.py::test_Homie_cover 
-enhomie/philips/plugins/test/test_helpers.py::test_phue_current 
-[gw3] [  8%] PASSED enhomie/homie/test/test_homie.py::test_Homie_cover 
-enhomie/homie/addons/test/test_logger.py::test_HomieLogger_cover 
-[gw2] [  9%] PASSED enhomie/ubiquiti/test/test_device.py::test_UbiqDevice 
-[gw0] [ 10%] PASSED enhomie/builtins/test/test_store.py::test_DriverBltnStore_cover 
-enhomie/homie/childs/test/test_aspire.py::test_HomieAspire_cover 
-enhomie/execution/test/test_dumped.py::test_arguments 
-[gw2] [ 10%] PASSED enhomie/execution/test/test_dumped.py::test_arguments 
-enhomie/homie/test/test_homie.py::test_Homie_actions 
-[gw3] [ 11%] PASSED enhomie/homie/addons/test/test_logger.py::test_HomieLogger_cover 
-enhomie/homie/addons/test/test_logger.py::test_HomieLogger 
-[gw0] [ 12%] PASSED enhomie/homie/childs/test/test_aspire.py::test_HomieAspire_cover 
-enhomie/homie/childs/test/test_aspire.py::test_HomieAspire 
-[gw1] [ 13%] PASSED enhomie/philips/plugins/test/test_helpers.py::test_phue_current 
-enhomie/philips/plugins/test/test_helpers.py::test_phue_sensors 
-[gw2] [ 14%] PASSED enhomie/homie/test/test_homie.py::test_Homie_actions 
-enhomie/homie/test/test_homie.py::test_Homie 
-[gw3] [ 15%] PASSED enhomie/homie/addons/test/test_logger.py::test_HomieLogger 
-enhomie/homie/addons/test/test_logger.py::test_HomieLogger_message 
-[gw0] [ 15%] PASSED enhomie/homie/childs/test/test_aspire.py::test_HomieAspire 
-enhomie/homie/threads/test/test_action.py::test_HomieActionItem 
-[gw1] [ 16%] PASSED enhomie/philips/plugins/test/test_helpers.py::test_phue_sensors 
-enhomie/philips/plugins/test/test_helpers.py::test_phue_changed 
-[gw2] [ 17%] PASSED enhomie/homie/test/test_homie.py::test_Homie 
-enhomie/philips/plugins/test/test_change.py::test_DriverPhueChange_cover 
-[gw3] [ 18%] PASSED enhomie/homie/addons/test/test_logger.py::test_HomieLogger_message 
-enhomie/philips/plugins/test/test_change.py::test_DriverPhueChange 
-[gw0] [ 19%] PASSED enhomie/homie/threads/test/test_action.py::test_HomieActionItem 
-enhomie/homie/threads/test/test_action.py::test_HomieAction 
-[gw1] [ 20%] PASSED enhomie/philips/plugins/test/test_helpers.py::test_phue_changed 
-enhomie/execution/test/test_config.py::test_arguments 
-[gw1] [ 20%] PASSED enhomie/execution/test/test_config.py::test_arguments 
-enhomie/philips/test/test_helpers.py::test_request_action 
-[gw0] [ 21%] PASSED enhomie/homie/threads/test/test_action.py::test_HomieAction 
-[gw2] [ 22%] PASSED enhomie/philips/plugins/test/test_change.py::test_DriverPhueChange_cover 
-enhomie/philips/test/test_origin.py::test_PhueOrigin_update 
-enhomie/homie/test/test_config.py::test_HomieConfig 
-[gw3] [ 23%] PASSED enhomie/philips/plugins/test/test_change.py::test_DriverPhueChange 
-enhomie/hubitat/test/test_helpers.py::test_request_action 
-[gw2] [ 24%] PASSED enhomie/homie/test/test_config.py::test_HomieConfig 
-enhomie/homie/test/test_config.py::test_HomieConfig_cover 
-[gw2] [ 25%] PASSED enhomie/homie/test/test_config.py::test_HomieConfig_cover 
-enhomie/homie/childs/test/test_group.py::test_HomieGroup 
-[gw1] [ 25%] PASSED enhomie/philips/test/test_helpers.py::test_request_action 
-enhomie/philips/plugins/test/test_scene.py::test_DriverPhueScene 
-[gw3] [ 26%] PASSED enhomie/hubitat/test/test_helpers.py::test_request_action 
-enhomie/homie/members/test/test_streams.py::test_HomieStreams 
-[gw0] [ 27%] PASSED enhomie/philips/test/test_origin.py::test_PhueOrigin_update 
-enhomie/homie/members/test/test_actions.py::test_HomieActions 
-[gw2] [ 28%] PASSED enhomie/homie/childs/test/test_group.py::test_HomieGroup 
-enhomie/homie/childs/test/test_group.py::test_HomieGroup_cover 
-[gw1] [ 29%] PASSED enhomie/philips/plugins/test/test_scene.py::test_DriverPhueScene 
-enhomie/philips/plugins/test/test_scene.py::test_DriverPhueScene_cover 
-[gw3] [ 30%] PASSED enhomie/homie/members/test/test_streams.py::test_HomieStreams 
-enhomie/philips/test/test_origin.py::test_PhueOrigin_action 
-[gw0] [ 30%] PASSED enhomie/homie/members/test/test_actions.py::test_HomieActions 
-enhomie/homie/addons/test/test_queue.py::test_HomieQueue 
-[gw2] [ 31%] PASSED enhomie/homie/childs/test/test_group.py::test_HomieGroup_cover 
-enhomie/hubitat/test/test_update.py::test_HubiUpdateItem 
-[gw0] [ 32%] PASSED enhomie/homie/addons/test/test_queue.py::test_HomieQueue 
-enhomie/homie/addons/test/test_queue.py::test_HomieQueueItem 
-[gw0] [ 33%] PASSED enhomie/homie/addons/test/test_queue.py::test_HomieQueueItem 
-[gw3] [ 34%] PASSED enhomie/philips/test/test_origin.py::test_PhueOrigin_action 
-enhomie/philips/test/test_origin.py::test_PhueOrigin_source 
-enhomie/execution/test/test_service.py::test_arguments 
-[gw0] [ 35%] PASSED enhomie/execution/test/test_service.py::test_arguments 
-enhomie/restful/test/test_service.py::test_RestfulService_cover 
-[gw1] [ 35%] PASSED enhomie/philips/plugins/test/test_scene.py::test_DriverPhueScene_cover 
-enhomie/hubitat/test/test_models.py::test_HubiModels_cover 
-[gw1] [ 36%] PASSED enhomie/hubitat/test/test_models.py::test_HubiModels_cover 
-enhomie/homie/plugins/test/test_driver.py::test_HomieDriver_cover 
-[gw2] [ 37%] PASSED enhomie/hubitat/test/test_update.py::test_HubiUpdateItem 
-enhomie/homie/plugins/test/test_where.py::test_HomieWhere 
-[gw1] [ 38%] PASSED enhomie/homie/plugins/test/test_driver.py::test_HomieDriver_cover 
-enhomie/homie/members/test/test_member.py::test_HomieMember_cover 
-[gw0] [ 39%] PASSED enhomie/restful/test/test_service.py::test_RestfulService_cover 
-enhomie/restful/test/test_service.py::test_RestfulService_forbid 
-[gw2] [ 40%] PASSED enhomie/homie/plugins/test/test_where.py::test_HomieWhere 
-enhomie/homie/addons/test/test_desired.py::test_HomieDesiredItem 
-[gw3] [ 40%] PASSED enhomie/philips/test/test_origin.py::test_PhueOrigin_source 
-enhomie/philips/test/test_origin.py::test_PhueOrigin 
-[gw1] [ 41%] PASSED enhomie/homie/members/test/test_member.py::test_HomieMember_cover 
-enhomie/ubiquiti/plugins/test/test_helpers.py::test_ubiq_latest 
-[gw2] [ 42%] PASSED enhomie/homie/addons/test/test_desired.py::test_HomieDesiredItem 
-enhomie/utils/test/test_child.py::test_InvalidChild 
-[gw0] [ 43%] PASSED enhomie/restful/test/test_service.py::test_RestfulService_forbid 
-enhomie/restful/test/test_service.py::test_RestfulService 
-[gw1] [ 44%] PASSED enhomie/ubiquiti/plugins/test/test_helpers.py::test_ubiq_latest 
-enhomie/philips/plugins/test/test_button.py::test_DriverPhueButton 
-[gw3] [ 45%] PASSED enhomie/philips/test/test_origin.py::test_PhueOrigin 
-enhomie/philips/test/test_origin.py::test_PhueOrigin_stream 
-[gw2] [ 45%] PASSED enhomie/utils/test/test_child.py::test_InvalidChild 
-enhomie/utils/test/test_child.py::test_InvalidChild_cover 
-[gw2] [ 46%] PASSED enhomie/utils/test/test_child.py::test_InvalidChild_cover 
-enhomie/hubitat/test/test_origin.py::test_HubiOrigin 
-[gw1] [ 47%] PASSED enhomie/philips/plugins/test/test_button.py::test_DriverPhueButton 
-enhomie/hubitat/test/test_origin.py::test_HubiOrigin_source 
-[gw2] [ 48%] PASSED enhomie/hubitat/test/test_origin.py::test_HubiOrigin 
-enhomie/hubitat/test/test_origin.py::test_HubiOrigin_update 
-[gw3] [ 49%] PASSED enhomie/philips/test/test_origin.py::test_PhueOrigin_stream 
-enhomie/homie/members/test/test_updates.py::test_HomieUpdates 
-[gw2] [ 50%] PASSED enhomie/hubitat/test/test_origin.py::test_HubiOrigin_update 
-enhomie/hubitat/test/test_origin.py::test_HubiOrigin_action 
-[gw1] [ 50%] PASSED enhomie/hubitat/test/test_origin.py::test_HubiOrigin_source 
-enhomie/homie/threads/test/test_thread.py::test_HomieThread_cover 
-[gw3] [ 51%] PASSED enhomie/homie/members/test/test_updates.py::test_HomieUpdates 
-enhomie/execution/test/test_action.py::test_arguments 
-[gw3] [ 52%] PASSED enhomie/execution/test/test_action.py::test_arguments 
-enhomie/homie/members/test/test_restful.py::test_HomieRestful 
-[gw2] [ 53%] PASSED enhomie/hubitat/test/test_origin.py::test_HubiOrigin_action 
-enhomie/philips/plugins/test/test_contact.py::test_DriverPhueContact 
-[gw1] [ 54%] PASSED enhomie/homie/threads/test/test_thread.py::test_HomieThread_cover 
-enhomie/philips/test/test_update.py::test_PhueUpdateItem 
-[gw2] [ 55%] PASSED enhomie/philips/plugins/test/test_contact.py::test_DriverPhueContact 
-enhomie/ubiquiti/test/test_update.py::test_UbiqUpdateItem 
-[gw1] [ 55%] PASSED enhomie/philips/test/test_update.py::test_PhueUpdateItem 
-enhomie/homie/plugins/test/test_occur.py::test_HomieOccur 
-[gw2] [ 56%] PASSED enhomie/ubiquiti/test/test_update.py::test_UbiqUpdateItem 
-enhomie/homie/childs/test/test_childs.py::test_HomieChilds_cover 
-[gw1] [ 57%] PASSED enhomie/homie/plugins/test/test_occur.py::test_HomieOccur 
-enhomie/homie/childs/test/test_child.py::test_HomieChild_cover 
-[gw2] [ 58%] PASSED enhomie/homie/childs/test/test_childs.py::test_HomieChilds_cover 
-enhomie/homie/childs/test/test_childs.py::test_HomieChilds 
-[gw1] [ 59%] PASSED enhomie/homie/childs/test/test_child.py::test_HomieChild_cover 
-enhomie/philips/plugins/test/test_motion.py::test_DriverPhueMotion 
-[gw2] [ 60%] PASSED enhomie/homie/childs/test/test_childs.py::test_HomieChilds 
-enhomie/builtins/test/test_period.py::test_DriverBltnPeriod 
-[gw1] [ 60%] PASSED enhomie/philips/plugins/test/test_motion.py::test_DriverPhueMotion 
-enhomie/philips/plugins/test/test_motion.py::test_DriverPhueMotion_cover 
-[gw2] [ 61%] PASSED enhomie/builtins/test/test_period.py::test_DriverBltnPeriod 
-enhomie/hubitat/test/test_device.py::test_HubiDevice 
-[gw2] [ 62%] PASSED enhomie/hubitat/test/test_device.py::test_HubiDevice 
-enhomie/builtins/test/test_regexp.py::test_DriverBltnRegexp 
-[gw1] [ 63%] PASSED enhomie/philips/plugins/test/test_motion.py::test_DriverPhueMotion_cover 
-enhomie/builtins/test/test_period.py::test_DriverBltnPeriod_cover 
-[gw2] [ 64%] PASSED enhomie/builtins/test/test_regexp.py::test_DriverBltnRegexp 
-enhomie/philips/test/test_action.py::test_PhueAction_cover 
-[gw1] [ 65%] PASSED enhomie/builtins/test/test_period.py::test_DriverBltnPeriod_cover 
-enhomie/homie/plugins/test/test_plugin.py::test_HomiePlugin_cover 
-[gw2] [ 65%] PASSED enhomie/philips/test/test_action.py::test_PhueAction_cover 
-enhomie/homie/childs/test/test_desire.py::test_HomieDesire 
-[gw1] [ 66%] PASSED enhomie/homie/plugins/test/test_plugin.py::test_HomiePlugin_cover 
-enhomie/homie/addons/test/test_aspired.py::test_HomieAspiredItem 
-[gw2] [ 67%] PASSED enhomie/homie/childs/test/test_desire.py::test_HomieDesire 
-enhomie/homie/childs/test/test_desire.py::test_HomieDesires_cover 
-[gw1] [ 68%] PASSED enhomie/homie/addons/test/test_aspired.py::test_HomieAspiredItem 
-enhomie/homie/addons/test/test_aspired.py::test_HomieAspired 
-[gw2] [ 69%] PASSED enhomie/homie/childs/test/test_desire.py::test_HomieDesires_cover 
-enhomie/homie/test/test_service.py::test_HomieService_healths 
-[gw1] [ 70%] PASSED enhomie/homie/addons/test/test_aspired.py::test_HomieAspired 
-enhomie/homie/addons/test/test_aspired.py::test_HomieAspired_cover 
-[gw2] [ 70%] PASSED enhomie/homie/test/test_service.py::test_HomieService_healths 
-enhomie/homie/test/test_service.py::test_HomieService_cover 
-[gw1] [ 71%] PASSED enhomie/homie/addons/test/test_aspired.py::test_HomieAspired_cover 
-enhomie/homie/test/test_service.py::test_HomieService 
-[gw2] [ 72%] PASSED enhomie/homie/test/test_service.py::test_HomieService_cover 
-enhomie/ubiquiti/plugins/test/test_client.py::test_DriverUbiqClient_cover 
-[gw2] [ 73%] PASSED enhomie/ubiquiti/plugins/test/test_client.py::test_DriverUbiqClient_cover 
-enhomie/ubiquiti/plugins/test/test_client.py::test_DriverUbiqClient 
-[gw2] [ 74%] PASSED enhomie/ubiquiti/plugins/test/test_client.py::test_DriverUbiqClient 
-enhomie/homie/threads/test/test_stream.py::test_HomieStream 
-[gw2] [ 75%] PASSED enhomie/homie/threads/test/test_stream.py::test_HomieStream 
-enhomie/homie/threads/test/test_stream.py::test_HomieStreamItem 
-[gw2] [ 75%] PASSED enhomie/homie/threads/test/test_stream.py::test_HomieStreamItem 
-enhomie/execution/test/test_crypts.py::test_arguments 
-[gw2] [ 76%] PASSED enhomie/execution/test/test_crypts.py::test_arguments 
-enhomie/builtins/test/test_models.py::test_BltnModels_cover 
-[gw2] [ 77%] PASSED enhomie/builtins/test/test_models.py::test_BltnModels_cover 
-enhomie/homie/childs/test/test_device.py::test_HomieDevice_cover 
-[gw2] [ 78%] PASSED enhomie/homie/childs/test/test_device.py::test_HomieDevice_cover 
-enhomie/ubiquiti/test/test_origin.py::test_UbiqOrigin_source 
-[gw0] [ 79%] PASSED enhomie/restful/test/test_service.py::test_RestfulService 
-enhomie/philips/plugins/test/test_button.py::test_DriverPhueButton_cover 
-[gw2] [ 80%] PASSED enhomie/ubiquiti/test/test_origin.py::test_UbiqOrigin_source 
-enhomie/ubiquiti/test/test_origin.py::test_UbiqOrigin 
-[gw0] [ 80%] PASSED enhomie/philips/plugins/test/test_button.py::test_DriverPhueButton_cover 
-enhomie/execution/test/test_persist.py::test_arguments 
-[gw0] [ 81%] PASSED enhomie/execution/test/test_persist.py::test_arguments 
-enhomie/restful/test/test_persist.py::test_get_persists 
-[gw2] [ 82%] PASSED enhomie/ubiquiti/test/test_origin.py::test_UbiqOrigin 
-enhomie/ubiquiti/test/test_origin.py::test_UbiqOrigin_update 
-[gw0] [ 83%] PASSED enhomie/restful/test/test_persist.py::test_get_persists 
-enhomie/homie/addons/test/test_desired.py::test_HomieDesired 
-[gw2] [ 84%] PASSED enhomie/ubiquiti/test/test_origin.py::test_UbiqOrigin_update 
-enhomie/homie/threads/test/test_update.py::test_HomieUpdate 
-[gw2] [ 85%] PASSED enhomie/homie/threads/test/test_update.py::test_HomieUpdate 
 enhomie/homie/threads/test/test_update.py::test_HomieUpdateItem 
-[gw2] [ 85%] PASSED enhomie/homie/threads/test/test_update.py::test_HomieUpdateItem 
-enhomie/execution/test/test_desired.py::test_arguments 
-[gw2] [ 86%] PASSED enhomie/execution/test/test_desired.py::test_arguments 
-enhomie/restful/test/test_static.py::test_get_static 
-[gw2] [ 87%] PASSED enhomie/restful/test/test_static.py::test_get_static 
+enhomie/execution/test/test_service.py::test_arguments 
+enhomie/philips/test/test_origin.py::test_PhueOrigin_update 
+[gw0] [  0%] PASSED enhomie/execution/test/test_service.py::test_arguments 
+enhomie/restful/test/test_service.py::test_RestfulService_forbid 
+[gw3] [  1%] PASSED enhomie/builtins/test/test_store.py::test_DriverBltnStore 
+enhomie/homie/members/test/test_actions.py::test_HomieActions 
+[gw0] [  2%] PASSED enhomie/restful/test/test_service.py::test_RestfulService_forbid 
+enhomie/restful/test/test_service.py::test_RestfulService_cover 
+[gw1] [  3%] PASSED enhomie/homie/threads/test/test_update.py::test_HomieUpdateItem 
+enhomie/execution/test/test_action.py::test_arguments 
+[gw2] [  4%] PASSED enhomie/philips/test/test_origin.py::test_PhueOrigin_update 
+[gw1] [  5%] PASSED enhomie/execution/test/test_action.py::test_arguments 
+enhomie/hubitat/test/test_update.py::test_HubiUpdateItem 
+enhomie/philips/test/test_origin.py::test_PhueOrigin 
+[gw1] [  5%] PASSED enhomie/hubitat/test/test_update.py::test_HubiUpdateItem 
+enhomie/homie/childs/test/test_device.py::test_HomieDevice_cover 
+[gw3] [  6%] PASSED enhomie/homie/members/test/test_actions.py::test_HomieActions 
+enhomie/philips/test/test_stream.py::test_PhueStreamItem 
+[gw0] [  7%] PASSED enhomie/restful/test/test_service.py::test_RestfulService_cover 
+enhomie/restful/test/test_service.py::test_RestfulService 
+[gw1] [  8%] PASSED enhomie/homie/childs/test/test_device.py::test_HomieDevice_cover 
+enhomie/homie/childs/test/test_child.py::test_HomieChild_cover 
+[gw2] [  9%] PASSED enhomie/philips/test/test_origin.py::test_PhueOrigin 
+enhomie/philips/test/test_origin.py::test_PhueOrigin_stream 
+[gw3] [ 10%] PASSED enhomie/philips/test/test_stream.py::test_PhueStreamItem 
+enhomie/philips/test/test_stream.py::test_PhueStream_samples 
+[gw1] [ 10%] PASSED enhomie/homie/childs/test/test_child.py::test_HomieChild_cover 
+enhomie/philips/test/test_origin.py::test_PhueOrigin_source 
+[gw2] [ 11%] PASSED enhomie/philips/test/test_origin.py::test_PhueOrigin_stream 
+enhomie/philips/test/test_models.py::test_PhueModels_cover 
+[gw2] [ 12%] PASSED enhomie/philips/test/test_models.py::test_PhueModels_cover 
+enhomie/restful/test/test_persist.py::test_get_persists 
+[gw3] [ 13%] PASSED enhomie/philips/test/test_stream.py::test_PhueStream_samples 
+enhomie/execution/test/test_crypts.py::test_arguments 
+[gw3] [ 14%] PASSED enhomie/execution/test/test_crypts.py::test_arguments 
 enhomie/homie/addons/test/test_persist.py::test_HomiePersist 
-[gw2] [ 88%] PASSED enhomie/homie/addons/test/test_persist.py::test_HomiePersist 
+[gw1] [ 15%] PASSED enhomie/philips/test/test_origin.py::test_PhueOrigin_source 
+enhomie/philips/test/test_origin.py::test_PhueOrigin_action 
+[gw2] [ 15%] PASSED enhomie/restful/test/test_persist.py::test_get_persists 
+enhomie/execution/test/test_persist.py::test_arguments 
+[gw2] [ 16%] PASSED enhomie/execution/test/test_persist.py::test_arguments 
+enhomie/builtins/test/test_store.py::test_DriverBltnStore_cover 
+[gw3] [ 17%] PASSED enhomie/homie/addons/test/test_persist.py::test_HomiePersist 
 enhomie/homie/addons/test/test_persist.py::test_HomiePersist_cover 
-[gw2] [ 89%] PASSED enhomie/homie/addons/test/test_persist.py::test_HomiePersist_cover 
-enhomie/philips/test/test_device.py::test_PhueDevice 
-[gw0] [ 90%] PASSED enhomie/homie/addons/test/test_desired.py::test_HomieDesired 
-enhomie/homie/addons/test/test_desired.py::test_HomieDesired_cover 
-[gw2] [ 90%] PASSED enhomie/philips/test/test_device.py::test_PhueDevice 
-enhomie/hubitat/test/test_action.py::test_HubiAction_cover 
-[gw2] [ 91%] PASSED enhomie/hubitat/test/test_action.py::test_HubiAction_cover 
+[gw1] [ 18%] PASSED enhomie/philips/test/test_origin.py::test_PhueOrigin_action 
+enhomie/ubiquiti/test/test_device.py::test_UbiqDevice 
+[gw2] [ 19%] PASSED enhomie/builtins/test/test_store.py::test_DriverBltnStore_cover 
+enhomie/homie/members/test/test_streams.py::test_HomieStreams 
+[gw3] [ 20%] PASSED enhomie/homie/addons/test/test_persist.py::test_HomiePersist_cover 
+enhomie/hubitat/test/test_origin.py::test_HubiOrigin_update 
+[gw1] [ 20%] PASSED enhomie/ubiquiti/test/test_device.py::test_UbiqDevice 
+enhomie/philips/test/test_update.py::test_PhueUpdateItem 
+[gw2] [ 21%] PASSED enhomie/homie/members/test/test_streams.py::test_HomieStreams 
+enhomie/philips/plugins/test/test_scene.py::test_DriverPhueScene_cover 
+[gw3] [ 22%] PASSED enhomie/hubitat/test/test_origin.py::test_HubiOrigin_update 
+enhomie/hubitat/test/test_origin.py::test_HubiOrigin 
+[gw2] [ 23%] PASSED enhomie/philips/plugins/test/test_scene.py::test_DriverPhueScene_cover 
+enhomie/philips/plugins/test/test_scene.py::test_DriverPhueScene 
+[gw1] [ 24%] PASSED enhomie/philips/test/test_update.py::test_PhueUpdateItem 
+enhomie/execution/test/test_restful.py::test_arguments 
+[gw1] [ 25%] PASSED enhomie/execution/test/test_restful.py::test_arguments 
+enhomie/ubiquiti/plugins/test/test_helpers.py::test_ubiq_latest 
+[gw3] [ 25%] PASSED enhomie/hubitat/test/test_origin.py::test_HubiOrigin 
+enhomie/hubitat/test/test_origin.py::test_HubiOrigin_source 
+[gw2] [ 26%] PASSED enhomie/philips/plugins/test/test_scene.py::test_DriverPhueScene 
+enhomie/homie/childs/test/test_childs.py::test_HomieChilds 
+[gw1] [ 27%] PASSED enhomie/ubiquiti/plugins/test/test_helpers.py::test_ubiq_latest 
+enhomie/homie/threads/test/test_stream.py::test_HomieStreamItem 
+[gw3] [ 28%] PASSED enhomie/hubitat/test/test_origin.py::test_HubiOrigin_source 
+enhomie/hubitat/test/test_origin.py::test_HubiOrigin_action 
+[gw1] [ 29%] PASSED enhomie/homie/threads/test/test_stream.py::test_HomieStreamItem 
+enhomie/homie/threads/test/test_stream.py::test_HomieStream 
+[gw2] [ 30%] PASSED enhomie/homie/childs/test/test_childs.py::test_HomieChilds 
+enhomie/homie/childs/test/test_childs.py::test_HomieChilds_cover 
+[gw2] [ 30%] PASSED enhomie/homie/childs/test/test_childs.py::test_HomieChilds_cover 
+enhomie/homie/test/test_config.py::test_HomieConfig_cover 
+[gw2] [ 31%] PASSED enhomie/homie/test/test_config.py::test_HomieConfig_cover 
+enhomie/homie/test/test_config.py::test_HomieConfig 
+[gw1] [ 32%] PASSED enhomie/homie/threads/test/test_stream.py::test_HomieStream 
+enhomie/hubitat/test/test_models.py::test_HubiModels_cover 
+[gw1] [ 33%] PASSED enhomie/hubitat/test/test_models.py::test_HubiModels_cover 
+enhomie/hubitat/test/test_helpers.py::test_request_action 
+[gw2] [ 34%] PASSED enhomie/homie/test/test_config.py::test_HomieConfig 
+enhomie/philips/test/test_helpers.py::test_request_action 
+[gw3] [ 35%] PASSED enhomie/hubitat/test/test_origin.py::test_HubiOrigin_action 
+enhomie/homie/childs/test/test_group.py::test_HomieGroup 
+[gw1] [ 35%] PASSED enhomie/hubitat/test/test_helpers.py::test_request_action 
+enhomie/homie/addons/test/test_aspired.py::test_HomieAspiredItem 
+[gw3] [ 36%] PASSED enhomie/homie/childs/test/test_group.py::test_HomieGroup 
+enhomie/homie/childs/test/test_group.py::test_HomieGroup_cover 
+[gw2] [ 37%] PASSED enhomie/philips/test/test_helpers.py::test_request_action 
 enhomie/utils/test/test_param.py::test_InvalidParam 
-[gw2] [ 92%] PASSED enhomie/utils/test/test_param.py::test_InvalidParam 
-enhomie/philips/test/test_surgeon.py::test_surgeon 
-[gw2] [ 93%] PASSED enhomie/philips/test/test_surgeon.py::test_surgeon 
+[gw3] [ 38%] PASSED enhomie/homie/childs/test/test_group.py::test_HomieGroup_cover 
+enhomie/homie/addons/test/test_queue.py::test_HomieQueue 
+[gw1] [ 39%] PASSED enhomie/homie/addons/test/test_aspired.py::test_HomieAspiredItem 
+enhomie/homie/addons/test/test_aspired.py::test_HomieAspired 
+[gw3] [ 40%] PASSED enhomie/homie/addons/test/test_queue.py::test_HomieQueue 
+enhomie/homie/addons/test/test_queue.py::test_HomieQueueItem 
+[gw3] [ 40%] PASSED enhomie/homie/addons/test/test_queue.py::test_HomieQueueItem 
+enhomie/philips/plugins/test/test_helpers.py::test_phue_sensors 
+[gw2] [ 41%] PASSED enhomie/utils/test/test_param.py::test_InvalidParam 
+enhomie/homie/childs/test/test_desire.py::test_HomieDesire 
+[gw1] [ 42%] PASSED enhomie/homie/addons/test/test_aspired.py::test_HomieAspired 
+enhomie/homie/addons/test/test_aspired.py::test_HomieAspired_cover 
+[gw2] [ 43%] PASSED enhomie/homie/childs/test/test_desire.py::test_HomieDesire 
+enhomie/homie/childs/test/test_desire.py::test_HomieDesires_cover 
+[gw3] [ 44%] PASSED enhomie/philips/plugins/test/test_helpers.py::test_phue_sensors 
+enhomie/philips/test/test_action.py::test_PhueAction_cover 
+[gw2] [ 45%] PASSED enhomie/homie/childs/test/test_desire.py::test_HomieDesires_cover 
+enhomie/homie/plugins/test/test_plugin.py::test_HomiePlugin_cover 
+[gw1] [ 45%] PASSED enhomie/homie/addons/test/test_aspired.py::test_HomieAspired_cover 
+enhomie/homie/test/test_models.py::test_HomieModels_cover 
+[gw1] [ 46%] PASSED enhomie/homie/test/test_models.py::test_HomieModels_cover 
+enhomie/philips/plugins/test/test_helpers.py::test_phue_changed 
+[gw2] [ 47%] PASSED enhomie/homie/plugins/test/test_plugin.py::test_HomiePlugin_cover 
+enhomie/homie/members/test/test_updates.py::test_HomieUpdates 
+[gw3] [ 48%] PASSED enhomie/philips/test/test_action.py::test_PhueAction_cover 
+enhomie/hubitat/test/test_device.py::test_HubiDevice 
+[gw2] [ 49%] PASSED enhomie/homie/members/test/test_updates.py::test_HomieUpdates 
 enhomie/execution/test/test_backup.py::test_arguments 
-[gw2] [ 94%] PASSED enhomie/execution/test/test_backup.py::test_arguments 
-[gw0] [ 95%] PASSED enhomie/homie/addons/test/test_desired.py::test_HomieDesired_cover 
+[gw2] [ 50%] PASSED enhomie/execution/test/test_backup.py::test_arguments 
+enhomie/execution/test/test_config.py::test_arguments 
+[gw2] [ 50%] PASSED enhomie/execution/test/test_config.py::test_arguments 
+enhomie/homie/test/test_homie.py::test_Homie_cover 
+[gw2] [ 51%] PASSED enhomie/homie/test/test_homie.py::test_Homie_cover 
+enhomie/homie/test/test_homie.py::test_Homie_actions 
+[gw1] [ 52%] PASSED enhomie/philips/plugins/test/test_helpers.py::test_phue_changed 
+enhomie/philips/plugins/test/test_helpers.py::test_phue_current 
+[gw3] [ 53%] PASSED enhomie/hubitat/test/test_device.py::test_HubiDevice 
+enhomie/homie/plugins/test/test_driver.py::test_HomieDriver_cover 
+[gw0] [ 54%] PASSED enhomie/restful/test/test_service.py::test_RestfulService 
+enhomie/philips/plugins/test/test_motion.py::test_DriverPhueMotion 
+[gw2] [ 55%] PASSED enhomie/homie/test/test_homie.py::test_Homie_actions 
+enhomie/homie/test/test_homie.py::test_Homie_jinja2 
+[gw3] [ 55%] PASSED enhomie/homie/plugins/test/test_driver.py::test_HomieDriver_cover 
+enhomie/ubiquiti/test/test_origin.py::test_UbiqOrigin_source 
+[gw1] [ 56%] PASSED enhomie/philips/plugins/test/test_helpers.py::test_phue_current 
+enhomie/ubiquiti/test/test_origin.py::test_UbiqOrigin 
+[gw0] [ 57%] PASSED enhomie/philips/plugins/test/test_motion.py::test_DriverPhueMotion 
+enhomie/philips/plugins/test/test_motion.py::test_DriverPhueMotion_cover 
+[gw2] [ 58%] PASSED enhomie/homie/test/test_homie.py::test_Homie_jinja2 
+enhomie/homie/test/test_homie.py::test_Homie_printer 
+[gw3] [ 59%] PASSED enhomie/ubiquiti/test/test_origin.py::test_UbiqOrigin_source 
+enhomie/ubiquiti/test/test_origin.py::test_UbiqOrigin_update 
+[gw0] [ 60%] PASSED enhomie/philips/plugins/test/test_motion.py::test_DriverPhueMotion_cover 
+enhomie/homie/threads/test/test_update.py::test_HomieUpdate 
+[gw1] [ 60%] PASSED enhomie/ubiquiti/test/test_origin.py::test_UbiqOrigin 
+enhomie/homie/members/test/test_member.py::test_HomieMember_cover 
+[gw2] [ 61%] PASSED enhomie/homie/test/test_homie.py::test_Homie_printer 
+enhomie/homie/test/test_homie.py::test_Homie 
+[gw3] [ 62%] PASSED enhomie/ubiquiti/test/test_origin.py::test_UbiqOrigin_update 
+enhomie/homie/test/test_service.py::test_HomieService 
+[gw0] [ 63%] PASSED enhomie/homie/threads/test/test_update.py::test_HomieUpdate 
+enhomie/execution/test/test_desired.py::test_arguments 
+[gw0] [ 64%] PASSED enhomie/execution/test/test_desired.py::test_arguments 
+enhomie/homie/plugins/test/test_occur.py::test_HomieOccur 
+[gw1] [ 65%] PASSED enhomie/homie/members/test/test_member.py::test_HomieMember_cover 
+enhomie/homie/members/test/test_restful.py::test_HomieRestful 
+[gw2] [ 65%] PASSED enhomie/homie/test/test_homie.py::test_Homie 
+enhomie/homie/threads/test/test_thread.py::test_HomieThread_cover 
+[gw0] [ 66%] PASSED enhomie/homie/plugins/test/test_occur.py::test_HomieOccur 
+enhomie/philips/plugins/test/test_change.py::test_DriverPhueChange 
+[gw2] [ 67%] PASSED enhomie/homie/threads/test/test_thread.py::test_HomieThread_cover 
+enhomie/homie/test/test_service.py::test_HomieService_healths 
+[gw0] [ 68%] PASSED enhomie/philips/plugins/test/test_change.py::test_DriverPhueChange 
+enhomie/philips/plugins/test/test_change.py::test_DriverPhueChange_cover 
+[gw2] [ 69%] PASSED enhomie/homie/test/test_service.py::test_HomieService_healths 
+enhomie/homie/addons/test/test_desired.py::test_HomieDesired 
+[gw0] [ 70%] PASSED enhomie/philips/plugins/test/test_change.py::test_DriverPhueChange_cover 
 enhomie/ubiquiti/test/test_models.py::test_UbiqModels_cover 
-[gw0] [ 95%] PASSED enhomie/ubiquiti/test/test_models.py::test_UbiqModels_cover 
-[gw3] [ 96%] PASSED enhomie/homie/members/test/test_restful.py::test_HomieRestful 
+[gw0] [ 70%] PASSED enhomie/ubiquiti/test/test_models.py::test_UbiqModels_cover 
+enhomie/homie/addons/test/test_desired.py::test_HomieDesired_cover 
+[gw2] [ 71%] PASSED enhomie/homie/addons/test/test_desired.py::test_HomieDesired 
+enhomie/homie/addons/test/test_desired.py::test_HomieDesiredItem 
+[gw2] [ 72%] PASSED enhomie/homie/addons/test/test_desired.py::test_HomieDesiredItem 
+enhomie/philips/plugins/test/test_button.py::test_DriverPhueButton 
+[gw0] [ 73%] PASSED enhomie/homie/addons/test/test_desired.py::test_HomieDesired_cover 
+enhomie/philips/test/test_surgeon.py::test_surgeon 
+[gw2] [ 74%] PASSED enhomie/philips/plugins/test/test_button.py::test_DriverPhueButton 
+enhomie/philips/plugins/test/test_button.py::test_DriverPhueButton_cover 
+[gw2] [ 75%] PASSED enhomie/philips/plugins/test/test_button.py::test_DriverPhueButton_cover 
+enhomie/hubitat/test/test_action.py::test_HubiAction_cover 
+[gw0] [ 75%] PASSED enhomie/philips/test/test_surgeon.py::test_surgeon 
+enhomie/homie/childs/test/test_origin.py::test_HomieOrigin_cover 
+[gw2] [ 76%] PASSED enhomie/hubitat/test/test_action.py::test_HubiAction_cover 
+enhomie/ubiquiti/test/test_update.py::test_UbiqUpdateItem 
+[gw0] [ 77%] PASSED enhomie/homie/childs/test/test_origin.py::test_HomieOrigin_cover 
+enhomie/philips/test/test_device.py::test_PhueDevice 
+[gw2] [ 78%] PASSED enhomie/ubiquiti/test/test_update.py::test_UbiqUpdateItem 
+enhomie/restful/test/test_static.py::test_get_static 
+[gw0] [ 79%] PASSED enhomie/philips/test/test_device.py::test_PhueDevice 
+enhomie/homie/threads/test/test_action.py::test_HomieAction 
+[gw2] [ 80%] PASSED enhomie/restful/test/test_static.py::test_get_static 
+enhomie/homie/threads/test/test_action.py::test_HomieActionItem 
+[gw0] [ 80%] PASSED enhomie/homie/threads/test/test_action.py::test_HomieAction 
+enhomie/builtins/test/test_period.py::test_DriverBltnPeriod 
+[gw2] [ 81%] PASSED enhomie/homie/threads/test/test_action.py::test_HomieActionItem 
+enhomie/builtins/test/test_period.py::test_DriverBltnPeriod_cover 
+[gw2] [ 82%] PASSED enhomie/builtins/test/test_period.py::test_DriverBltnPeriod_cover 
+enhomie/ubiquiti/plugins/test/test_client.py::test_DriverUbiqClient_cover 
+[gw0] [ 83%] PASSED enhomie/builtins/test/test_period.py::test_DriverBltnPeriod 
+enhomie/ubiquiti/plugins/test/test_client.py::test_DriverUbiqClient 
+[gw2] [ 84%] PASSED enhomie/ubiquiti/plugins/test/test_client.py::test_DriverUbiqClient_cover 
+enhomie/homie/childs/test/test_aspire.py::test_HomieAspire 
+[gw0] [ 85%] PASSED enhomie/ubiquiti/plugins/test/test_client.py::test_DriverUbiqClient 
+enhomie/homie/childs/test/test_aspire.py::test_HomieAspire_cover 
+[gw0] [ 85%] PASSED enhomie/homie/childs/test/test_aspire.py::test_HomieAspire_cover 
 enhomie/homie/childs/test/test_scene.py::test_HomieScene 
-[gw3] [ 97%] PASSED enhomie/homie/childs/test/test_scene.py::test_HomieScene 
+[gw2] [ 86%] PASSED enhomie/homie/childs/test/test_aspire.py::test_HomieAspire 
+enhomie/homie/plugins/test/test_where.py::test_HomieWhere 
+[gw0] [ 87%] PASSED enhomie/homie/childs/test/test_scene.py::test_HomieScene 
 enhomie/philips/plugins/test/test_contact.py::test_DriverPhueContact_cover 
-[gw3] [ 98%] PASSED enhomie/philips/plugins/test/test_contact.py::test_DriverPhueContact_cover 
-[gw1] [ 99%] PASSED enhomie/homie/test/test_service.py::test_HomieService 
+[gw2] [ 88%] PASSED enhomie/homie/plugins/test/test_where.py::test_HomieWhere 
+enhomie/philips/plugins/test/test_contact.py::test_DriverPhueContact 
+[gw0] [ 89%] PASSED enhomie/philips/plugins/test/test_contact.py::test_DriverPhueContact_cover 
+enhomie/builtins/test/test_regexp.py::test_DriverBltnRegexp 
+[gw2] [ 90%] PASSED enhomie/philips/plugins/test/test_contact.py::test_DriverPhueContact 
+enhomie/utils/test/test_child.py::test_InvalidChild_cover 
+[gw2] [ 90%] PASSED enhomie/utils/test/test_child.py::test_InvalidChild_cover 
+enhomie/homie/addons/test/test_logger.py::test_HomieLogger_cover 
+[gw0] [ 91%] PASSED enhomie/builtins/test/test_regexp.py::test_DriverBltnRegexp 
+enhomie/utils/test/test_child.py::test_InvalidChild 
+[gw2] [ 92%] PASSED enhomie/homie/addons/test/test_logger.py::test_HomieLogger_cover 
+enhomie/homie/addons/test/test_logger.py::test_HomieLogger 
+[gw0] [ 93%] PASSED enhomie/utils/test/test_child.py::test_InvalidChild 
+enhomie/homie/addons/test/test_logger.py::test_HomieLogger_message 
+[gw2] [ 94%] PASSED enhomie/homie/addons/test/test_logger.py::test_HomieLogger 
+enhomie/builtins/test/test_models.py::test_BltnModels_cover 
+[gw2] [ 95%] PASSED enhomie/builtins/test/test_models.py::test_BltnModels_cover 
+[gw0] [ 95%] PASSED enhomie/homie/addons/test/test_logger.py::test_HomieLogger_message 
+[gw1] [ 96%] PASSED enhomie/homie/members/test/test_restful.py::test_HomieRestful 
+enhomie/execution/test/test_dumped.py::test_arguments 
+[gw1] [ 97%] PASSED enhomie/execution/test/test_dumped.py::test_arguments 
+[gw3] [ 98%] PASSED enhomie/homie/test/test_service.py::test_HomieService 
 enhomie/homie/test/test_service.py::test_HomieService_dryrun 
-[gw1] [100%] PASSED enhomie/homie/test/test_service.py::test_HomieService_dryrun 
+[gw3] [ 99%] PASSED enhomie/homie/test/test_service.py::test_HomieService_dryrun 
+enhomie/homie/test/test_service.py::test_HomieService_cover 
+[gw3] [100%] PASSED enhomie/homie/test/test_service.py::test_HomieService_cover 
 
 =============================== warnings summary ===============================
 .venv-package/lib/python3.12/site-packages/fastapi/testclient.py:1
@@ -494,7 +494,7 @@ enhomie/utils/test/test_param.py                   17      0   100%
 enhomie/utils/tests.py                             22      0   100%
 -------------------------------------------------------------------
 TOTAL                                            8100      0   100%
-======================= 120 passed, 4 warnings in 40.89s =======================
+======================= 120 passed, 4 warnings in 41.10s =======================
     DONE
   ● Write coveragepy output to htmlcov..
     DONE
