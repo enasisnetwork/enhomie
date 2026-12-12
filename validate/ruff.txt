@@ -4519,7 +4519,7 @@ help: Convert to `X | None`
 270 |         scene: Optional['HomieScene'] = None,
     |
 
-PLR1704 Redefining argument with the local name `target`
+PLR1704 Redefining parameter with the local name `target`
    --> enhomie/homie/members/actions.py:295:13
     |
 293 |         items = aitems.items()
@@ -13567,7 +13567,7 @@ help: Remove unused `noqa` directive
 304 | ) -> Response:
     |
 
-B008 Do not perform function call `Security` in argument defaults; instead, perform the call within the function, or read the default from a module-level singleton variable
+B008 Do not perform function call `Security` in parameter defaults; instead, perform the call within the function, or read the default from a module-level singleton variable
    --> enhomie/restful/server.py:333:36
     |
 331 | async def _authenticate(
