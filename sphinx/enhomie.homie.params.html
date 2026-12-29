@@ -25,19 +25,19 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+  
+  <link href="_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx_js.css" />
     <link rel="stylesheet" type="text/css" href="_static/style.css?v=0634628b" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+  
+  <script defer src="_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
     <script src="_static/documentation_options.js?v=5929fcd5"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
@@ -72,7 +72,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="search.html"
@@ -87,7 +88,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -143,10 +144,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -173,10 +174,10 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
@@ -483,7 +484,7 @@
 <dl class="py class">
 <dt class="sig sig-object py" id="enhomie.homie.params.common.HomieParamsModel">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">enhomie.homie.params.common.</span></span><span class="sig-name descname"><span class="pre">HomieParamsModel</span></span><a class="reference internal" href="_modules/enhomie/homie/params/common.html#HomieParamsModel"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#enhomie.homie.params.common.HomieParamsModel" title="Link to this definition">#</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.types.html#encommon.types.classes.BaseModel" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">BaseModel</span></code></a></p>
+<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.types.html#encommon.types.classes.BaseModel" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">BaseModel</span></code></a></p>
 <p>Process and validate the Homie configuration parameters.</p>
 </dd></dl>
 
@@ -843,7 +844,7 @@
 <dl class="py class">
 <dt class="sig sig-object py" id="enhomie.homie.params.homie.HomieParams">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">enhomie.homie.params.homie.</span></span><span class="sig-name descname"><span class="pre">HomieParams</span></span><a class="reference internal" href="_modules/enhomie/homie/params/homie.html#HomieParams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#enhomie.homie.params.homie.HomieParams" title="Link to this definition">#</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.Params" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Params</span></code></a></p>
+<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.Params" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Params</span></code></a></p>
 <p>Process and validate the core configuration parameters.</p>
 <div class="pst-scrollable-table-container"><table class="table" id="id7">
 <caption><span class="caption-text">Fields</span><a class="headerlink" href="#id7" title="Link to this table">#</a></caption>
@@ -899,19 +900,19 @@
 <td></td>
 </tr>
 <tr class="row-odd"><td><p><code class="xref py py-obj docutils literal notranslate"><span class="pre">enconfig</span></code></p></td>
-<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.ConfigParams" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">ConfigParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
+<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.ConfigParams" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">ConfigParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
 <td><p>No</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">None</span></code></p></td>
 <td></td>
 </tr>
 <tr class="row-even"><td><p><code class="xref py py-obj docutils literal notranslate"><span class="pre">encrypts</span></code></p></td>
-<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.crypts.html#encommon.crypts.params.CryptsParams" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">CryptsParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
+<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.crypts.html#encommon.crypts.params.CryptsParams" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">CryptsParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
 <td><p>No</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">None</span></code></p></td>
 <td></td>
 </tr>
 <tr class="row-odd"><td><p><code class="xref py py-obj docutils literal notranslate"><span class="pre">enlogger</span></code></p></td>
-<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.LoggerParams" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">LoggerParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
+<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.LoggerParams" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">LoggerParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
 <td><p>No</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">None</span></code></p></td>
 <td></td>
@@ -1896,7 +1897,7 @@ for <cite>family</cite>, those will be with an OR relationship.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="enhomie.homie.params.HomieParams">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">enhomie.homie.params.</span></span><span class="sig-name descname"><span class="pre">HomieParams</span></span><a class="reference internal" href="_modules/enhomie/homie/params/homie.html#HomieParams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#enhomie.homie.params.HomieParams" title="Link to this definition">#</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.Params" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Params</span></code></a></p>
+<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.Params" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Params</span></code></a></p>
 <p>Process and validate the core configuration parameters.</p>
 <div class="pst-scrollable-table-container"><table class="table" id="id19">
 <caption><span class="caption-text">Fields</span><a class="headerlink" href="#id19" title="Link to this table">#</a></caption>
@@ -1952,19 +1953,19 @@ for <cite>family</cite>, those will be with an OR relationship.</p>
 <td></td>
 </tr>
 <tr class="row-odd"><td><p><code class="xref py py-obj docutils literal notranslate"><span class="pre">enconfig</span></code></p></td>
-<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.ConfigParams" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">ConfigParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
+<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.ConfigParams" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">ConfigParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
 <td><p>No</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">None</span></code></p></td>
 <td></td>
 </tr>
 <tr class="row-even"><td><p><code class="xref py py-obj docutils literal notranslate"><span class="pre">encrypts</span></code></p></td>
-<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.crypts.html#encommon.crypts.params.CryptsParams" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">CryptsParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
+<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.crypts.html#encommon.crypts.params.CryptsParams" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">CryptsParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
 <td><p>No</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">None</span></code></p></td>
 <td></td>
 </tr>
 <tr class="row-odd"><td><p><code class="xref py py-obj docutils literal notranslate"><span class="pre">enlogger</span></code></p></td>
-<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.LoggerParams" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">LoggerParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
+<td><p><a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.config.html#encommon.config.params.LoggerParams" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">LoggerParams</span></code></a> | <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></a></p></td>
 <td><p>No</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">None</span></code></p></td>
 <td></td>
@@ -2111,7 +2112,7 @@ for <cite>family</cite>, those will be with an OR relationship.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="enhomie.homie.params.HomieParamsModel">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">enhomie.homie.params.</span></span><span class="sig-name descname"><span class="pre">HomieParamsModel</span></span><a class="reference internal" href="_modules/enhomie/homie/params/common.html#HomieParamsModel"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#enhomie.homie.params.HomieParamsModel" title="Link to this definition">#</a></dt>
-<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.types.html#encommon.types.classes.BaseModel" title="(in encommon v0.23.1)"><code class="xref py py-class docutils literal notranslate"><span class="pre">BaseModel</span></code></a></p>
+<dd><p>Bases: <a class="reference external" href="https://enasisnetwork.github.io/encommon/sphinx/encommon.types.html#encommon.types.classes.BaseModel" title="(in encommon v0.24.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">BaseModel</span></code></a></p>
 <p>Process and validate the Homie configuration parameters.</p>
 </dd></dl>
 
@@ -3505,9 +3506,9 @@ for <cite>family</cite>, those will be with an OR relationship.</p>
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
-<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+  
+  <script defer src="_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -3540,7 +3541,7 @@ for <cite>family</cite>, those will be with an OR relationship.</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>
